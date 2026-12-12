@@ -1,18 +1,20 @@
 {
- "lastRun": "2026-12-12T07:58:00.389Z",
+ "lastRun": "2026-12-12T08:13:00.103Z",
  "sources": {
   "591": {
-   "lastRun": "2026-12-12T07:58:00.389Z",
-   "inSearch": 2763,
+   "lastRun": "2026-12-12T08:13:00.103Z",
+   "inSearch": 2762,
    "matched": 488
   }
  },
  "translate": {
-  "at": "2026-12-12T08:01:18.009Z",
-  "done": 0,
+  "at": "2026-12-12T08:16:18.883Z",
+  "done": 1,
   "failed": 0,
   "remaining": 0,
-  "errors": []
+  "errors": [
+   "gtx 429"
+  ]
  },
  "nextRun": "2026-12-12T08:12:59Z",
  "budget": 40000,
