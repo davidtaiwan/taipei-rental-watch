@@ -1,18 +1,19 @@
 {
- "lastRun": "2026-12-28T06:43:05.082Z",
+ "lastRun": "2026-12-28T06:58:04.473Z",
  "sources": {
   "591": {
-   "lastRun": "2026-12-28T06:43:05.082Z",
-   "inSearch": 2753,
-   "matched": 478
+   "lastRun": "2026-12-28T06:58:04.473Z",
+   "inSearch": 2758,
+   "matched": 474
   }
  },
  "translate": {
-  "at": "2026-12-28T06:46:35.565Z",
+  "at": "2026-12-28T07:01:43.713Z",
   "done": 0,
   "failed": 5,
   "remaining": 1,
   "errors": [
+   "gtx 429",
    "URI malformed"
   ]
  },
