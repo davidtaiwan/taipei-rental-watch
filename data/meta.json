@@ -1,20 +1,21 @@
 {
- "lastRun": "2026-12-29T03:59:06.325Z",
+ "lastRun": "2026-12-29T04:14:06.656Z",
  "sources": {
   "591": {
-   "lastRun": "2026-12-29T03:59:06.325Z",
-   "inSearch": 2843,
-   "matched": 478
+   "lastRun": "2026-12-29T04:14:06.656Z",
+   "inSearch": 2842,
+   "matched": 480
   }
  },
  "translate": {
-  "at": "2026-12-29T04:02:37.482Z",
+  "at": "2026-12-29T04:17:35.590Z",
   "done": 0,
   "failed": 5,
-  "remaining": 1,
+  "remaining": 3,
   "errors": [
    "gtx 429",
-   "URI malformed"
+   "dict 429",
+   "mymemory 429"
   ]
  },
  "nextRun": "2026-12-29T04:14:05Z",
